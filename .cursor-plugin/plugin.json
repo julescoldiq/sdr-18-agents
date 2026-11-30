@@ -1,8 +1,8 @@
 {
   "name": "sdr-team",
-  "displayName": "17-agent SDR team",
+  "displayName": "18-agent SDR team",
   "version": "1.0.0",
-  "description": "17 AI agents that run a full sales funnel through the hosted ColdIQ MCP. Sign in with your ColdIQ account on first connect; no API key needed.",
+  "description": "18 AI agents that run a full sales funnel through the hosted ColdIQ MCP. Sign in with your ColdIQ account on first connect; no API key needed.",
   "author": { "name": "ColdIQ" },
   "homepage": "https://coldiq.com",
   "license": "MIT",
