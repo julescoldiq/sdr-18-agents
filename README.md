@@ -56,7 +56,7 @@ It signs in with your ColdIQ account (OAuth). There is no API key to paste and n
 ### 2. Load the agents
 
 - **Grok Bot**: create one Bot per agent. Paste the content of its `SKILL.md` as the Bot instructions. Start with 01, 08, 09 and 13: that is a working funnel already.
-- **Grok Build**: `grok plugin install https://github.com/julescoldiq/sdr-17-agents`. The plugin bundles the 18 skills and the ColdIQ MCP. Then open `/mcps`, select `coldiq`, press `i` to sign in.
+- **Grok Build**: `grok plugin install https://github.com/julescoldiq/sdr-18-agents`. The plugin bundles the 18 skills and the ColdIQ MCP. Then open `/mcps`, select `coldiq`, press `i` to sign in.
 - **Claude Code**: `./install.sh claude` copies the 18 skills to `~/.claude/skills/`. Then: `/01-icp-finder B2B SaaS in France, 20 to 200 employees`.
 - **Cursor**: `./install.sh cursor` writes them to `.cursor/rules/` of the current project.
 - **Codex**: `./install.sh codex` writes one `AGENTS.md` with the 18 agents.
