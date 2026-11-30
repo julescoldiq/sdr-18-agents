@@ -25,7 +25,7 @@ Either a list of domains to check, or keywords your buyers advertise on (example
 1. From keywords, find the advertisers: `call_endpoint` with `api: "adyntel"`, `path: "/adyntel/meta-ad-search"` (`keyword`, `country_code`) for Meta, and `path: "/adyntel/linkedin-keyword-search"` (`keyword`, `country`) for LinkedIn.
 2. From a list of domains, check each platform: `path: "/adyntel/facebook"` (`company_domain`, `active_status`), `path: "/adyntel/google"` (`company_domain`) and `path: "/adyntel/linkedin"` (`company_domain`). Adyntel bills one flat price per call, so give the number of calls and the price before a batch.
 3. When you do not need Adyntel specifically, `search_ads` on the ColdIQ MCP runs the same search through a waterfall and bills only on success.
-4. Keep only active ads. Per company, count the ads per platform and note the newest ad date and the landing page they push.
+4. Keep only active ads, and only the ads whose advertiser is the company itself: the LinkedIn Ad Library also lists thought-leader ads its employees promote. Per company, count the ads per platform and note the newest ad date and the landing page they push.
 
 ## What you return
 Company, domain, platforms with active ads, number of ads per platform, newest ad date, landing page, one ad headline.
